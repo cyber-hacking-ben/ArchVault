@@ -1,0 +1,5 @@
+{
+  "name": "ArchVault",
+  "description": "ArchVault is a demo-ready MVP dApp marketplace for architectural building plans on the Base blockchain. Architects can list plans, and buyers can purchase and download them after a successful transaction.",
+  "requestFramePermissions": []
+}
